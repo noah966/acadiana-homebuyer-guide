@@ -1,4 +1,3 @@
 User-agent: *
 Allow: /
-
 Sitemap: https://noah966.github.io/acadiana-homebuyer-guide/sitemap.xml
