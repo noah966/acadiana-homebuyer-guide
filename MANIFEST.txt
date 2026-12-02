@@ -1,0 +1,17 @@
+Acadiana first-time homebuyer guide — GitHub Pages bundle
+Public files only. No secrets, no Worker code, no tokens.
+Live site: https://noah966.github.io/acadiana-homebuyer-guide/
+Form endpoint: https://acadiana-homebuyer.acadiana-homebuyer.workers.dev/submit
+Built: 2026-12-02 America/Chicago
+
+Files:
+  .github/workflows/pages.yml
+  .nojekyll
+  README.md
+  assets/app.js
+  assets/calc.js
+  assets/config.js
+  assets/style.css
+  index.html
+  robots.txt
+  sitemap.xml
